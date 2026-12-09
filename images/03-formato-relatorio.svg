@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="430" viewBox="0 0 980 430" role="img" aria-label="Formato fixo do relatório de análise">
+  <rect width="980" height="430" rx="14" fill="#050A12"/>
+  <text x="490" y="50" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="bold" fill="#FFFFFF">Toda análise, o mesmo formato</text>
+  <g font-family="sans-serif" font-size="16.5">
+    <rect x="70" y="80" width="840" height="280" rx="14" fill="#0B1626" stroke="#2EA8FF"/>
+    <text x="104" y="122" fill="#FFFFFF" font-weight="bold">Contexto</text><text x="300" y="122" fill="#9FB3C8">laboratório ou produção? exposto? que dados?</text>
+    <text x="104" y="158" fill="#FFFFFF" font-weight="bold">Vulnerabilidade</text><text x="300" y="158" fill="#9FB3C8">onde, por quê, CWE / OWASP / MITRE ATT&amp;CK</text>
+    <text x="104" y="194" fill="#FFFFFF" font-weight="bold">Impacto</text><text x="300" y="194" fill="#9FB3C8">confidencialidade, integridade, disponibilidade</text>
+    <text x="104" y="230" fill="#FFFFFF" font-weight="bold">Probabilidade</text><text x="300" y="230" fill="#9FB3C8">exposição, facilidade, controles existentes</text>
+    <text x="104" y="266" fill="#FFC857" font-weight="bold">Severidade</text><text x="300" y="266" fill="#9FB3C8">impacto × probabilidade, com justificativa</text>
+    <text x="104" y="302" fill="#35E0A1" font-weight="bold">Correção + validação</text><text x="380" y="302" fill="#9FB3C8">antes/depois confirmado em laboratório</text>
+    <text x="490" y="404" text-anchor="middle" fill="#9FB3C8">Formato fixo = casos comparáveis = portfólio que mostra método.</text>
+  </g>
+</svg>
